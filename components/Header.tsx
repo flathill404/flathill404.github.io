@@ -30,8 +30,6 @@ export default function Header() {
 				<Link href="/diary">★ 日記</Link>
 				<span className="text-accent-pink">|</span>
 				<Link href="/shelf">★ 本棚</Link>
-				<span className="text-accent-pink">|</span>
-				<Link href="/tools">★ ツール</Link>
 			</nav>
 		</header>
 	);

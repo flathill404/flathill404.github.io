@@ -39,9 +39,6 @@ const nextConfig: NextConfig = {
 			{ protocol: "https", hostname: "www.c-r.com" },
 		],
 	},
-	experimental: {
-		optimizePackageImports: ["@tonejs/midi", "tone", "react-icons"],
-	},
 };
 
 export default nextConfig;
