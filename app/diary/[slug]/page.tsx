@@ -29,23 +29,30 @@ export default async function DiaryEntryPage({ params }: Props) {
 	if (!entry) notFound();
 
 	return (
-		<div className="space-y-4">
-			<div className="text-center">
-				<p className="text-accent-cyan text-sm">{entry.date}</p>
-				<h2 className="text-accent-yellow font-bold my-2">★ {entry.title} ★</h2>
-			</div>
+		<article className="space-y-10">
+			<header>
+				<time
+					dateTime={entry.date}
+					className="font-mono text-sm text-muted tabular-nums"
+				>
+					{entry.date}
+				</time>
+				<h1 className="text-2xl font-semibold tracking-tight mt-2">
+					{entry.title}
+				</h1>
+			</header>
 
-			<div className="border-2 border-accent-pink p-4">
-				<div
-					className="diary-content"
-					// biome-ignore lint/security/noDangerouslySetInnerHtml: This is necessary to render the HTML content of the diary entry.
-					dangerouslySetInnerHTML={{ __html: entry.html }}
-				/>
-			</div>
+			<div
+				className="diary-content"
+				// biome-ignore lint/security/noDangerouslySetInnerHtml: This is necessary to render the HTML content of the diary entry.
+				dangerouslySetInnerHTML={{ __html: entry.html }}
+			/>
 
-			<div className="text-center text-sm">
-				<Link href="/diary">{"<<< 日記一覧に戻る"}</Link>
-			</div>
-		</div>
+			<p className="text-sm">
+				<Link href="/diary" className="text-muted hover:text-foreground">
+					← 日記一覧
+				</Link>
+			</p>
+		</article>
 	);
 }

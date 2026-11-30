@@ -17,15 +17,13 @@ export default function ShelfPage() {
 		: [];
 
 	return (
-		<div className="space-y-4">
-			<h2 className="text-center text-accent-yellow font-bold my-4">
-				★ 本棚 ★
-			</h2>
-			<p className="text-center text-sm text-accent-cyan">
-				読んだ本の一覧です。クリックで詳細が見れます。
-			</p>
+		<div className="space-y-10">
+			<header>
+				<h1 className="text-2xl font-semibold tracking-tight">本棚</h1>
+				<p className="text-muted mt-2">読んだ本の一覧です。</p>
+			</header>
 
-			<div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+			<div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-5 gap-y-8">
 				{books.map((book) => (
 					<BookCard key={book.url} book={book} />
 				))}

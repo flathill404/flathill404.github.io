@@ -15,29 +15,25 @@ export default function ErrorView({
 	title = "Error",
 }: ErrorViewProps) {
 	return (
-		<div className="text-center py-8 space-y-4">
-			<h1 className="text-2xl font-bold text-accent-pink animate-blink">
-				‼！ {title} ‼！
-			</h1>
+		<div className="py-8 space-y-6">
+			<h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
 
-			<div className="w-48 mx-auto border-2 border-accent-pink p-1">
+			{message && <p className="text-muted">{message}</p>}
+
+			<div className="w-48">
 				<Image
 					src={imageSrc}
 					alt={altText}
 					width={800}
 					height={600}
-					className="w-full h-auto object-contain"
+					className="w-full h-auto object-contain rounded-md"
 					priority
 				/>
 			</div>
 
-			{message && <p className="text-accent-yellow text-sm">{message}</p>}
-
-			<div className="my-4">
-				<Link href="/" className="text-accent-cyan">
-					{">>> ホームに戻る <<<"}
-				</Link>
-			</div>
+			<p>
+				<Link href="/">ホームに戻る</Link>
+			</p>
 		</div>
 	);
 }
