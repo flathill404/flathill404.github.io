@@ -1,37 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const navItems = [
+	{ href: "/diary", label: "日記" },
+	{ href: "/shelf", label: "本棚" },
+];
+
 export default function Header() {
 	return (
-		<header className="text-center py-4 border-b-2 border-accent-pink mb-4">
-			<div className="mb-2">
+		<header className="flex flex-wrap items-center justify-between gap-4 mb-14">
+			<Link
+				href="/"
+				className="flex items-center gap-3 no-underline font-semibold tracking-tight"
+			>
 				<Image
 					src="/images/ducks/duck.webp"
-					alt="flathill404"
-					width={64}
-					height={64}
-					className="mx-auto border-2 border-accent-cyan mb-2"
+					alt=""
+					width={32}
+					height={32}
+					className="rounded-full"
 					priority
 				/>
-				<h1 className="text-xl font-bold animate-rainbow">
-					★☆★ flathill404のホームページ ★☆★
-				</h1>
-			</div>
+				flathill404
+			</Link>
 
-			<div className="overflow-hidden whitespace-nowrap my-2 border border-accent-cyan py-1">
-				<span className="inline-block animate-marquee text-accent-yellow text-sm">
-					♪♪♪ ようこそ！flathill404のホームページへ！ ごゆっくりどうぞ♪♪♪
-				</span>
-			</div>
-
-			<nav className="flex justify-center gap-4 text-sm mt-2">
-				<Link href="/">★ ホーム</Link>
-				<span className="text-accent-pink">|</span>
-				<Link href="/diary">★ 日記</Link>
-				<span className="text-accent-pink">|</span>
-				<Link href="/shelf">★ 本棚</Link>
-				<span className="text-accent-pink">|</span>
-				<Link href="/tools">★ ツール</Link>
+			<nav className="flex gap-6 text-sm text-muted">
+				{navItems.map((item) => (
+					<Link
+						key={item.href}
+						href={item.href}
+						className="no-underline hover:text-foreground"
+					>
+						{item.label}
+					</Link>
+				))}
 			</nav>
 		</header>
 	);

@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
-import { Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import "./globals.css";
+
+const geistSans = Geist({
+	variable: "--font-geist-sans",
+	subsets: ["latin"],
+});
 
 const geistMono = Geist_Mono({
 	variable: "--font-geist-mono",
@@ -21,10 +26,10 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang="ja">
-			<body className={`${geistMono.variable}`}>
-				<div className="max-w-[640px] mx-auto px-4 py-2 min-h-screen">
+			<body className={`${geistSans.variable} ${geistMono.variable}`}>
+				<div className="max-w-170 mx-auto px-5 sm:px-6 py-10 sm:py-16 min-h-screen flex flex-col">
 					<Header />
-					<main>{children}</main>
+					<main className="flex-1">{children}</main>
 					<Footer />
 				</div>
 			</body>

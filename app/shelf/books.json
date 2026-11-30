@@ -214,7 +214,7 @@
 		"url": "https://www.amazon.co.jp/dp/4003243838",
 		"published_at": "1987/1/16",
 		"og_url": "https://www.iwanami.co.jp/book/b607489.html",
-		"og_image": "https://hondana-image.s3.amazonaws.com/book/image/607489/middle_3ac9930e-815e-4476-868c-d01bd87ac4f5.jpg"
+		"og_image": "https://hondana-image.s3.amazonaws.com/book/image/607489/middle_1386b1e1-f056-4c2f-8afd-cf8f8b41c069.jpg"
 	},
 	{
 		"title": "世界で闘うプログラミング力を鍛える本 コーディング面接189問とその解法",
@@ -873,5 +873,61 @@
 		"published_at": "2026/1/27",
 		"og_url": "https://www.ohtabooks.com/publish/2026/01/23173236.html",
 		"og_image": "https://www.ohtabooks.com/common/img/books/shinumade_h1obi_size1200.jpg"
+	},
+	{
+		"title": "ソフトウェアテスト徹底指南書 〜開発の高品質と高スピードを両立させる実践アプローチ",
+		"url": "https://www.amazon.co.jp/dp/4297149095",
+		"published_at": "2025/6/17",
+		"og_url": "https://gihyo.jp/book/2025/978-4-297-14909-3",
+		"og_image": "https://gihyo.jp/assets/images/cover/2025/9784297149093.jpg"
+	},
+	{
+		"title": "ソフトウェアアーキテクチャの基礎 第2版 ―エンジニアリングに基づく体系的アプローチ",
+		"url": "https://www.amazon.co.jp/dp/4814401558",
+		"published_at": "2026/3/6",
+		"og_url": "https://www.oreilly.co.jp/books/9784814401550/",
+		"og_image": "https://www.oreilly.co.jp/books/images/picture_large978-4-8144-0155-0.jpeg"
+	},
+	{
+		"title": "システム思考の世界へ ―複雑化する時代で考え続けるソフトウェア技術者のために (オライリー・ジャパン)",
+		"url": "https://www.amazon.co.jp/dp/4814401566",
+		"published_at": "2026/4/3",
+		"og_url": "https://www.oreilly.co.jp/books/9784814401567/",
+		"og_image": "https://www.oreilly.co.jp/books/images/picture_large978-4-8144-0156-7.jpeg"
+	},
+	{
+		"title": "UX for Business ―デジタル変革時代のビジネスデザイン手法 (オライリー・ジャパン)",
+		"url": "https://www.amazon.co.jp/dp/4814401477",
+		"published_at": "2026/3/25",
+		"og_url": "https://www.oreilly.co.jp/books/9784814401475/",
+		"og_image": "https://www.oreilly.co.jp/books/images/picture_large978-4-8144-0147-5.jpeg"
+	},
+	{
+		"title": "解読 データアーキテクチャ ―モダンデータウェアハウス、データファブリック、データレイクハウス、データメッシュの選び方",
+		"url": "https://www.amazon.co.jp/dp/4814401507",
+		"published_at": "2026/2/10",
+		"og_url": "https://www.oreilly.co.jp/books/9784814401505/",
+		"og_image": "https://www.oreilly.co.jp/books/images/picture_large978-4-8144-0150-5.jpeg"
+	},
+	{
+		"title": "学習する組織 ― システム思考で未来を創造する",
+		"url": "https://www.amazon.co.jp/dp/4862761011",
+		"published_at": "2011/06/21",
+		"og_url": "https://eijipress.co.jp/products/2101",
+		"og_image": "https://eijipress.co.jp/cdn/shop/products/9784862761019_1200x1200.jpg?v=1666600611"
+	},
+	{
+		"title": "仕様駆動開発 実践入門 ～ AIで実現する開発方法論",
+		"url": "https://www.amazon.co.jp/dp/4296080490",
+		"published_at": "2026/03/30",
+		"og_url": "https://bookplus.nikkei.com/atcl/catalog/26/03/13/02529/",
+		"og_image": "https://bookplus.nikkei.com/atcl/catalog/26/03/13/02529/9784296080496-b.jpg"
+	},
+	{
+		"title": "アーキテクチャモダナイゼーション 組織とビジネスの未来を設計する",
+		"url": "https://www.amazon.co.jp/dp/4798194077",
+		"published_at": "2026/02/24",
+		"og_url": "https://www.shoeisha.co.jp/book/detail/9784798195063",
+		"og_image": "https://www.seshop.com/static/images/product/27379/L.png"
 	}
 ]

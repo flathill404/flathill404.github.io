@@ -22,31 +22,41 @@ export default function DiaryPage() {
 	);
 
 	return (
-		<div className="space-y-4">
-			<h2 className="text-center text-accent-yellow font-bold my-4">
-				★ 日記 ★
-			</h2>
-			<p className="text-center text-sm text-accent-cyan">日々の記録です。</p>
+		<div className="space-y-10">
+			<header>
+				<h1 className="text-2xl font-semibold tracking-tight">日記</h1>
+				<p className="text-muted mt-2">日々の記録です。</p>
+			</header>
 
 			{Object.keys(grouped).length === 0 ? (
-				<p className="text-center text-sm text-gray-400">
-					まだ日記がありません。
-				</p>
+				<p className="text-muted">まだ日記がありません。</p>
 			) : (
 				Object.entries(grouped).map(([monthLabel, monthEntries]) => (
-					<div key={monthLabel} className="mb-4">
-						<h3 className="text-accent-lime font-bold text-sm mb-2">
-							【{monthLabel}】
-						</h3>
-						<div className="space-y-1 pl-2">
+					<section key={monthLabel}>
+						<h2 className="text-sm font-medium text-muted mb-3">
+							{monthLabel}
+						</h2>
+						<ul className="divide-y divide-border border-y border-border">
 							{monthEntries.map((entry) => (
-								<div key={entry.slug} className="text-sm">
-									<Link href={`/diary/${entry.slug}`}>► {entry.date}</Link>
-									<span className="text-gray-400"> - {entry.title}</span>
-								</div>
+								<li key={entry.slug}>
+									<Link
+										href={`/diary/${entry.slug}`}
+										className="flex gap-6 py-3 no-underline group"
+									>
+										<time
+											dateTime={entry.date}
+											className="font-mono text-sm text-muted tabular-nums shrink-0 pt-0.5"
+										>
+											{entry.date}
+										</time>
+										<span className="group-hover:text-accent">
+											{entry.title}
+										</span>
+									</Link>
+								</li>
 							))}
-						</div>
-					</div>
+						</ul>
+					</section>
 				))
 			)}
 		</div>

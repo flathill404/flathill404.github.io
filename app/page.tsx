@@ -96,72 +96,52 @@ const skillCategories: SkillCategory[] = [
 	},
 ];
 
+const profile = [
+	{ label: "職業", value: "フルスタックエンジニア" },
+	{ label: "趣味", value: "プログラミング、読書、音楽" },
+	{ label: "好きなもの", value: "平成のインターネット" },
+];
+
 export default function Home() {
 	return (
-		<div className="space-y-6">
-			{/* 自己紹介 */}
+		<div className="space-y-16">
 			<section>
-				<h2 className="text-center text-accent-yellow font-bold my-4">
-					★ 自己紹介（じこしょうかい） ★
-				</h2>
-				<div className="border-2 border-accent-pink p-4">
-					<table className="mx-auto text-sm">
-						<tbody>
-							<tr>
-								<td className="text-accent-cyan pr-4 py-1 align-top">
-									■ ハンドルネーム
-								</td>
-								<td className="py-1">flathill404</td>
-							</tr>
-							<tr>
-								<td className="text-accent-cyan pr-4 py-1 align-top">■ 職業</td>
-								<td className="py-1">フルスタックエンジニア</td>
-							</tr>
-							<tr>
-								<td className="text-accent-cyan pr-4 py-1 align-top">■ 趣味</td>
-								<td className="py-1">プログラミング、読書、音楽</td>
-							</tr>
-							<tr>
-								<td className="text-accent-cyan pr-4 py-1 align-top">
-									■ 好きなもの
-								</td>
-								<td className="py-1">平成のインターネット</td>
-							</tr>
-						</tbody>
-					</table>
-				</div>
+				<h1 className="text-3xl font-semibold tracking-tight mb-6">
+					flathill404
+				</h1>
+				<dl className="grid grid-cols-[auto_1fr] gap-x-8 gap-y-2 text-[0.9375rem]">
+					{profile.map((item) => (
+						<div key={item.label} className="contents">
+							<dt className="text-muted">{item.label}</dt>
+							<dd>{item.value}</dd>
+						</div>
+					))}
+				</dl>
 			</section>
 
-			{/* スキル一覧 */}
 			<section>
-				<h2 className="text-center text-accent-yellow font-bold my-4">
-					★ スキル一覧 ★
-				</h2>
+				<h2 className="text-sm font-medium text-muted mb-6">スキル</h2>
 
-				{skillCategories.map((category) => (
-					<div key={category.title} className="mb-6">
-						<h3 className="text-accent-lime font-bold text-sm mb-2">
-							【{category.title}】
-						</h3>
-						<div className="flex flex-wrap gap-2">
-							{category.skills.map((skill) => (
-								<span
-									key={skill.name}
-									className="inline-flex items-center gap-1 text-xs border border-accent-cyan/30 px-2 py-1"
-								>
-									<Image
-										src={skill.icon}
-										alt={skill.name}
-										width={16}
-										height={16}
-										className="inline"
-									/>
-									{skill.name}
-								</span>
-							))}
+				<div className="space-y-8">
+					{skillCategories.map((category) => (
+						<div key={category.title}>
+							<h3 className="text-[0.9375rem] font-semibold mb-3">
+								{category.title}
+							</h3>
+							<ul className="flex flex-wrap gap-2">
+								{category.skills.map((skill) => (
+									<li
+										key={skill.name}
+										className="inline-flex items-center gap-1.5 text-xs border border-border rounded-full px-2.5 py-1"
+									>
+										<Image src={skill.icon} alt="" width={14} height={14} />
+										{skill.name}
+									</li>
+								))}
+							</ul>
 						</div>
-					</div>
-				))}
+					))}
+				</div>
 			</section>
 		</div>
 	);
