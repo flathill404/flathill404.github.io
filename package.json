@@ -2,6 +2,7 @@
 	"name": "flathill404.github.io",
 	"version": "0.1.0",
 	"private": true,
+	"packageManager": "bun@1.3.6",
 	"scripts": {
 		"dev": "bun --bun next dev",
 		"prebuild": "bun scripts/diary.ts copy-assets",
