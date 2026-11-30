@@ -4,6 +4,7 @@
 	"private": true,
 	"packageManager": "bun@1.3.6",
 	"scripts": {
+		"predev": "bun scripts/diary.ts copy-assets",
 		"dev": "bun --bun next dev",
 		"prebuild": "bun scripts/diary.ts copy-assets",
 		"build": "bun --bun next build",
