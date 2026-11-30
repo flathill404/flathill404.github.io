@@ -7,13 +7,18 @@ export const metadata: Metadata = {
 	description: "読んだ本の一覧です。",
 };
 
+/** "2026/3/6" -> 20260306. Unknown or empty dates sort last. */
+function toSortKey(publishedAt: string | undefined): number {
+	const [y, m, d] = (publishedAt ?? "").split("/").map(Number);
+	if (!y) return Number.NEGATIVE_INFINITY;
+	return y * 10000 + (m || 0) * 100 + (d || 0);
+}
+
 export default function ShelfPage() {
 	const books = Array.isArray(booksData)
-		? booksData.sort((a, b) => {
-				if (!a.published_at) return 1;
-				if (!b.published_at) return -1;
-				return b.published_at.localeCompare(a.published_at);
-			})
+		? booksData.toSorted(
+				(a, b) => toSortKey(b.published_at) - toSortKey(a.published_at),
+			)
 		: [];
 
 	return (
